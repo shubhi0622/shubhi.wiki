@@ -19,7 +19,9 @@
 
       <a href=" [link to my video](https://www.youtube.com/watch?v=5RlzIwlN4Io) ">
 
-         <img src="https://img.youtube.com/vi/ the last part of my link /0.jpg" style="width:100%;">
+         <img src="https://img.youtube.com/vi/ the last part of my link /
+![](https://github.com/shubhi0622/shubhi/blob/master/_DSC5770-1.jpg)
+" style="width:100%;">
 
       </a>
 
